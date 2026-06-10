@@ -1,0 +1,8 @@
+# requirements.txt
+# This file lists the external python libraries required for our project.
+
+# The requests package is used for making HTTP/API calls
+requests==2.31.0
+
+# Optional package for colored terminal outputs (adds visual flair)
+colorama==0.4.6
